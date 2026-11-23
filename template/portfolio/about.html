@@ -56,7 +56,7 @@
           <li><span>Experience</span><b>{{engineer.year_of_experience}}+</b></li>
           <li><span>profession</span><b>{{engineer.profession}}</b></li>
           <li><span>Email</span><b>{{contact.email}}</b></li>
-          <li><span>phone</span><b>{{contact.phone}}</b></li>
+          <li><span>phone</span><b><a href="tel:{{contact.phone}}">{{contact.phone}}</a></b></li>
         </ul>
         <a href="{{engineer.resume.url}}" class="btn btn-primary btn-block" style="margin-top:24px;" download>⬇ Download Full Résumé</a>
       </div>

@@ -53,14 +53,18 @@
             <div class="icon">📍</div>
             <div><h4>Location</h4><p>{{contact.address}}</p></div>
           </div>
-          <div class="contact-info-row">
-            <div class="icon">✉️</div>
-            <div><h4>Email</h4><p>{{contact.email}}</p></div>
-          </div>
-          <div class="contact-info-row">
-            <div class="icon">📞</div>
-            <div><h4>Phone</h4><p>{{contact.phone}}</p></div>
-          </div>
+          <a href="mailto:{{contact.email}}">
+            <div class="contact-info-row">
+              <div class="icon">✉️</div>
+              <div><h4>Email</h4><p>{{contact.email}}</p></div>
+            </div>
+          </a>
+          <a href="tel:{{contact.phone}}">
+            <div class="contact-info-row">
+              <div class="icon">📞</div>
+              <div><h4>Phone</h4><p>{{contact.phone}}</p></div>
+            </div>
+          </a>
           <div class="contact-info-row">
             <div class="icon">💼</div>
             <div><h4>Availability</h4><p>{{contact.availability}}</p></div>

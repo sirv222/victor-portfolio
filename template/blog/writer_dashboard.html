@@ -153,11 +153,6 @@
   <footer>
     <div class="container footer-inner">
       <a href="{% url 'blog' %}" class="logo">Ink<span>&amp; Insight</span></a>
-      <div class="social-links">
-        {% for social in contact.socials.all %}
-        <a href="{{social.link}}" target="_blank" rel="noopener" aria-label="{{social.name}}">{{social.logo}}</a>
-        {% endfor %}
-      </div>
       <p class="footer-copy">© <span class="current-year"></span> Ink &amp; Insight. All rights reserved.</p>
     </div>
   </footer>

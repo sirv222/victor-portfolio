@@ -70,9 +70,15 @@
       {% endif %}
       <div class="blog-post-inner">
         <div class="blog-post-meta">
-          <a href="{% url 'author_profile' username=post.author.username %}" class="author-link">
-            {{ post.author.get_full_name|default:post.author.username }}
-          </a>
+          {% if request.user == post.author %}
+            <a href="{% url 'writer_dashboard' %}" class="author-link">
+              {{ post.author.get_full_name|default:post.author.username }}
+            </a>
+          {% else %}
+            <a href="{% url 'author_profile' username=post.author.username %}" class="author-link">
+              {{ post.author.get_full_name|default:post.author.username }}
+            </a>
+          {% endif %}  
           <span>•</span>
           <span>{{ post.publish_date|date:"M d, Y" }}</span>
         </div>

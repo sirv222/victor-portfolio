@@ -363,7 +363,7 @@ def add_blog_comment(request, slug):
                 ), slug, exc
             )
         messages.error(request, str(exc))
-        return redirect('blog')
+        return redirect(post.get_absolute_url())
     except Exception:
         logger.exception(
             'Unexpected comment failure for user=%s on post=%s', 
@@ -372,7 +372,7 @@ def add_blog_comment(request, slug):
                 ), slug
             )
         messages.error(request, 'We could not add your comment.')
-        return redirect('blog')
+        return redirect(post.get_absolute_url())
 
 
 @ratelimit(key='ip', rate='10/h', block=True)

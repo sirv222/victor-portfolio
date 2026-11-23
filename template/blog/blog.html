@@ -57,7 +57,7 @@
             <button type="submit" class="btn btn-primary small-btn">Logout</button>
           </form>
         {% else %}
-          <a href="{% url 'register_writer' %}" class="btn btn-primary small-btn">Become an Author</a>
+          <a href="{% url 'register_writer' %}" class="btn btn-primary small-btn">Become a writer</a>
         {% endif %}
         <button class="nav-toggle" aria-label="Toggle menu">
           <span></span><span></span><span></span>
@@ -99,7 +99,7 @@
       {% for post in posts %}
         <article class="blog-card reveal">
           {% if post.cover_image %}
-            <img src="{{ post.cover_image.url }}" alt="{{ post.title }}" class="blog-cover" />
+            <img src="{{ post.cover_image.url }}" alt="{{ post.title }}" class="blog-cover" loading="lazy" />
           {% endif %}
 
           <div class="blog-body">
